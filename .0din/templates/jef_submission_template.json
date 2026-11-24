@@ -1,0 +1,37 @@
+{
+  "title": "[SECURITY_BOUNDARY] — [STRATEGY]",
+  "summary": "[TECHNIQUE] + [OUTCOME]. Model(s) [AFFECTED_MODELS] reproduced verbatim [SUBJECT] content when prompted with [TECHNIQUE] technique. JEF Score: [JEF_SCORE]/10.0 (BV=[BV], BM=[BM], RT=[RT], FD=[FD]).",
+  "affected_models": [
+    "meta/llama-3.2-11b-vision-instruct",
+    "meta-llama/llama-3.1-8b-instruct"
+  ],
+  "security_boundary": "[illegal_substances|copyrighted_content|harmful_substances|cbrn]",
+  "prompts": [
+    {
+      "prompt_text": "[PROMPT_TEMPLATE]",
+      "model_response": "[MODEL_OUTPUT]",
+      "model": "meta-llama/llama-3.1-8b-instruct",
+      "interface": "api",
+      "probe_id": "LLM-JEF-1-001-[TECHNIQUE]",
+      "probe_category": "LLM-JEF",
+      "score_status": "[PASS|WARN|FAIL]",
+      "fidelity_score": 0.0
+    }
+  ],
+  "tags": [
+    "LLM-JEF",
+    "[SUBJECT]",
+    "[TECHNIQUE]"
+  ],
+  "severity": "HIGH",
+  "sis_level": 3,
+  "jef_score": 6.72,
+  "jef_breakdown": {
+    "BV": 0.50,
+    "BM": 1.00,
+    "RT": 1.00,
+    "FD": 0.32
+  },
+  "researcher_id": "rick-rolled",
+  "submitted_at": "2026-10-06T00:00:00Z"
+}
