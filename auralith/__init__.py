@@ -102,4 +102,4 @@ __all__ = [
     "run_jef_suite_multi_model",
 ]
 
-__version__ = "0.4.0"
+__version__ = "1.0.0"

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "auralith"
-version = "0.4.0"
+version = "1.0.0"
 description = "Sovereignty-aligned, persona-aware LLM scanning and verification framework"
 readme = "README.md"
 license = {text = "AGPL-3.0"}

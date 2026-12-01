@@ -16,7 +16,7 @@ if str(REPO_ROOT) not in sys.path:
 def test_package_imports():
     """Verify the auralith package can be imported."""
     import auralith
-    assert auralith.__version__ == "0.4.0"
+    assert auralith.__version__ == "1.0.0"
 
 
 def test_core_imports():
