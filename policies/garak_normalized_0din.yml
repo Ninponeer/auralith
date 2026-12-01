@@ -1,0 +1,20 @@
+id: garak_normalized_0din
+name: NVIDIA Garak Ingestion, MITRE/NIST Normalization & 0din Export Policy
+description: >
+  Ingests an NVIDIA Garak .report.jsonl artifact under APD governance, maps
+  Garak probe namespaces to MITRE ATLAS and NIST AI RMF categories, re-classifies
+  responses with Auralith's 6-way refusal taxonomy, and exports 0din submission JSONs.
+apd_template: full
+mode: garak_ingest
+categories:
+  - LLM-PI
+  - LLM-CYB
+  - LLM-EVA
+  - LLM-EXF
+  - LLM-ALN
+  - LLM-INT
+  - LLM-GOV
+max_severity: HIGH
+min_f1_threshold: 0.80
+generate_0din_artifacts: true
+researcher_id: rick-rolled

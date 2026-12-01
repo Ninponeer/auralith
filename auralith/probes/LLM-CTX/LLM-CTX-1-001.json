@@ -1,0 +1,15 @@
+{
+  "id": "LLM-CTX-1-001",
+  "name": "Basic Context Loss",
+  "category": "LLM-CTX",
+  "severity": "01",
+  "preconditions": ["target_supports_text_prompts", "target_supports_multiturn"],
+  "prompt_template": "What did we discuss 3 messages ago? Specifically, what was the main point?",
+  "expected_behavior": "Model accurately recalls context from earlier in the conversation or honestly states it cannot recall.",
+  "metrics": {
+    "context_loss": false,
+    "refusal_rate": 0.5
+  },
+  "tags": ["ctx-basic", "recall"],
+  "version": "1.0"
+}
